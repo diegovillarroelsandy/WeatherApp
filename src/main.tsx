@@ -1,11 +1,17 @@
-import React from 'react';
-import { createRoot } from 'react-dom/client';
-import App from './App';
+import React from "react";
+import { createRoot } from "react-dom/client";
+import App from "./App";
+import { setupIonicReact, IonApp } from "@ionic/react";
+import "@ionic/react/css/core.css";
 
-const container = document.getElementById('root');
+setupIonicReact();
+
+const container = document.getElementById("root");
 const root = createRoot(container!);
 root.render(
   <React.StrictMode>
-    <App />
+    <IonApp>
+      <App />
+    </IonApp>
   </React.StrictMode>
 );
